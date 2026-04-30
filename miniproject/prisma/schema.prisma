@@ -1,0 +1,52 @@
+datasource db{
+    provider = "postgresql"
+    url = env("DATABASE_URL")
+
+}
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+model Students {
+  roll_no String @unique
+  name  String
+  grade String
+  bloodgroup String
+  rank String
+
+}datasource db{
+    provider = "postgresql"
+    url = env("DATABASE_URL")
+
+}
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+model Students {
+  roll_no String @unique
+  name  String
+  grade String
+  bloodgroup String
+  rank String
+
+}datasource db{
+    provider = "postgresql"
+    url = env("DATABASE_URL")
+
+}
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+model Students {
+  roll_no String @unique
+  name  String
+  grade String
+  bloodgroup String
+  rank String
+
+}
